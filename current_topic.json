@@ -1,8 +1,8 @@
 {
-  "topic": "The Cloud Backlash Timeline",
-  "description": "A dramatic comparison of how the cloud’s biggest players reshuffled after the 2020–2023 cost shock, outages, and AI-driven spend surge—ending with 2025’s reinvention era.",
-  "unit": "Billions USD",
-  "value_prefix": "$",
+  "topic": "The Streaming Price War",
+  "description": "A timeline of how Netflix, Disney+, Max, and Prime Video fought for streaming share—while costs, churn, and ad-supported tiers reshaped the market from 2019 to 2025.",
+  "unit": "Millions of subscribers",
+  "value_prefix": "",
   "timeline_labels": [
     "2019",
     "2020",
@@ -10,106 +10,101 @@
     "2022",
     "2023",
     "2024",
-    "2025",
-    "2026"
+    "2025"
   ],
   "entities": [
     {
-      "name": "Amazon Web Services (AWS)",
-      "short_name": "AWS",
+      "name": "Netflix",
+      "short_name": "Netflix",
       "values": [
-        45,
-        56,
-        74,
-        98,
-        126,
-        162,
-        190,
-        225
+        167,
+        193,
+        214,
+        220,
+        235,
+        260,
+        275
       ],
-      "color": "#ff1a6a"
+      "color": "#ff5b1a"
     },
     {
-      "name": "Microsoft Azure",
-      "short_name": "Azure",
+      "name": "Disney+",
+      "short_name": "Disney+",
       "values": [
-        30,
-        38,
-        56,
-        79,
-        102,
-        128,
-        154,
-        186
-      ],
-      "color": "#ddff1a"
-    },
-    {
-      "name": "Google Cloud Platform",
-      "short_name": "GCP",
-      "values": [
-        9,
-        13,
-        20,
         26,
-        33,
-        44,
-        55,
-        68
+        73,
+        111,
+        150,
+        161,
+        150,
+        155
       ],
-      "color": "#1affaf"
+      "color": "#4bff1a"
     },
     {
-      "name": "IBM Cloud",
-      "short_name": "IBM",
+      "name": "Max (Warner Bros. Discovery)",
+      "short_name": "Max",
       "values": [
-        7,
-        6.5,
-        6.2,
-        6,
-        5.8,
-        5.9,
-        6,
-        6.1
+        34,
+        57,
+        76,
+        82,
+        95,
+        98,
+        105
       ],
-      "color": "#3c1aff"
+      "color": "#1abeff"
+    },
+    {
+      "name": "Amazon Prime Video",
+      "short_name": "PrimeVideo",
+      "values": [
+        90,
+        100,
+        110,
+        120,
+        135,
+        145,
+        155
+      ],
+      "color": "#cd1aff"
     }
   ],
-  "youtube_description": "☁️ The cloud story wasn’t linear—it was violent.\n\nIn this chart-race, we track annual revenue from 2019 to 2026 estimates and show the inflection points: the 2020 pandemic lift, the 2021 AI optimism, the 2022–2023 cost shock + migration turbulence, and the 2024–2026 “AI scale-up” wave.\n\nCHAPTERS\n00:00 — 2019–2020: AWS and Azure sprint while companies re-platform fast\n00:28 — 2021: AI workloads ignite spend; Azure closes the gap\n01:00 — 2022: Cost discipline begins—GCP starts to stabilize and grow steadily\n01:32 — 2023: The market “cuts cloud waste”; leaders keep compounding\n02:05 — 2024: AI demand becomes budgets’ new default\n02:38 — 2025: Massive scale-up; AWS still the engine, Azure the closer\n03:10 — 2026 (estimate): The AI infrastructure arms race locks in\n\nWhat makes this timeline hit different? Each year reflects a real business pivot—procurement pressure, outage/availability expectations, and the shift from “move to cloud” to “optimize + expand for AI.”\n\nLIKE + SUBSCRIBE if you want more chart-race breakdowns of the business world’s biggest wars.\n\nHashtags: #aws #azure #googlecloud #cloudcomputing #techstocks #aiinfrastructure #chartrace #marketshare #enterpriseit #reinventingtech",
-  "instagram_caption": "🚀 The cloud’s “cost shock” didn’t kill the winners—it rewired the map.\n\nPicture 2019: enterprises are still migrating, but they’re cautious. AWS is already the giant, cruising at about $45B in annual cloud revenue, with Azure at roughly $30B and Google Cloud around $9B. IBM Cloud is small but persistent—about $7B.\n\nThen 2020 hits. Pandemic acceleration + sudden digital demand means speed becomes the strategy. AWS jumps to ~$56B and Azure to ~$38B, while Google Cloud rises to ~$13B. IBM Cloud barely budges (~$6.5B). The “move fast” phase is on.\n\nBy 2021, the AI narrative turns into budgets you can actually buy. AWS surges to ~$74B, Azure to ~$56B, and Google Cloud to ~$20B—this is the moment the market learns that cloud isn’t just infrastructure anymore, it’s the execution layer for AI.\n\nBut in 2022–2023, the backlash arrives: cost discipline, workload right-sizing, and tighter governance. AWS still compounds to ~$98B in 2022 and then ~$126B in 2023—proof that optimization didn’t replace the cloud, it concentrated spending on the platforms that could scale efficiently. Azure keeps climbing too—~$79B in 2022 to ~ $102B in 2023. Google Cloud, instead of stalling, grows from ~$26B to ~$33B. Meanwhile IBM Cloud drifts sideways, hovering near ~$6B (roughly $6.0B–$5.8B). \n\nIn 2024–2025, the story flips again: AI scale-up becomes the default. AWS rockets to ~$162B (2024) and ~$190B (2025). Azure follows hard—~$128B then ~$154B. Google Cloud reaches ~$44B then ~$55B. IBM is still near flat at ~$5.9B to ~$6.0B.\n\nNow the cliffhanger: 2026 (estimate). AWS reaches ~$225B, Azure ~$186B, Google Cloud ~$68B, while IBM Cloud stays around ~$6.1B.\n\n📌 Question for you: In the “cloud backlash” era, who do you think benefits most—AWS’s scale advantage, Azure’s integration moat, or Google’s AI-first momentum? Drop your take—and tell me what topic I should chart-race next.",
-  "facebook_caption": "The cloud market’s recent era can be summarized as a dramatic cycle: migration acceleration (2020), AI-driven spend expansion (2021), a cost-and-governance backlash (2022–2023), and then a renewed AI infrastructure boom (2024–2026). \n\nFrom 2019 to 2025, AWS rose from about $45B to about $190B in annual cloud revenue, maintaining dominance even as enterprises demanded cost control. Azure climbed from roughly $30B to about $154B, narrowing the gap with consistent growth through the optimization cycle. Google Cloud grew from about $9B to about $55B, steadily compounding instead of collapsing during procurement tightening. \n\nBy contrast, IBM Cloud shows a markedly different trajectory—staying near ~$6B across the period—highlighting how smaller challengers struggled to compete for the highest-volume AI and enterprise workloads.\n\nIn 2026 (estimate), AWS is projected around $225B, Azure around $186B, Google Cloud around $68B, and IBM Cloud around $6.1B.\n\n#cloudcomputing #aws #azure #googlecloud #enterpriseit #aiinfrastructure #techindustry #cio #datacenters #chartrace",
-  "threads_caption": "Cloud got “punished” for costs… but the leaders still kept winning. 📈\n\nAWS goes from ~$45B (2019) to ~$190B (2025), Azure from ~$30B to ~$154B, and Google Cloud from ~$9B to ~$55B. Meanwhile IBM Cloud basically flatlines around ~$6B.\n\nMy question: do you think the next phase is more about cost efficiency (FinOps) or pure AI scale? And which platform do you bet on?",
-  "twitter_caption": "Cloud backlash didn’t stop growth—it concentrated it. AWS ~ $190B (2025), Azure ~$154B, Google ~$55B. IBM Cloud ~ $6B. 2026 estimate: AWS ~$225B 👀",
+  "youtube_description": "🎬 How did streaming go from “land grab” to “profit fight”?\n\nIn this video timeline comparison, we track subscriber momentum across Netflix, Disney+, Max, and Prime Video from 2019 through 2025—capturing the pivot points that turned binge growth into churn control, password cracking, and ad-tier expansion.\n\nChapters:\n00:00 — The 2019 baseline: streaming as a premium add-on\n00:35 — 2020 surge: global lockdown tailwinds\n01:15 — 2021 peak momentum: content spend meets retention pressure\n02:05 — 2022 reality check: price hikes + account sharing collide\n02:55 — 2023 split strategy: ads, bundles, and “good enough” growth\n03:50 — 2024 slowdown: Disney+ flattens while Netflix accelerates\n04:45 — 2025 end state: winners optimize for engagement and margins\n\nWhat to watch for in the chart race:\n- Netflix’s long climb despite market saturation\n- Disney+ hitting a growth wall after rapid 2020–2022 expansion\n- Max stabilizing as bundles and regional strategies mature\n- Prime Video compounding through Amazon’s broader ecosystem\n\nIf you want more chart-race timelines like this, subscribe and comment: Which platform do you think wins the next phase—ad-supported growth or premium retention?",
+  "instagram_caption": "🚀 The Streaming Price War is why your “cheap plan” suddenly wasn’t cheap.\n\nPicture 2019: streaming is still a premium hobby—Netflix is already massive (167M subs), but the market feels wide open. Then 2020 hits and suddenly everyone’s at home scrolling. Netflix climbs to 193M, Disney+ explodes from 26M to 73M, and the “we’ll figure it out later” content arms race begins in full force.\n\nBy 2021, the fight turns from *launching* to *retaining*. Netflix reaches 214M. Disney+ roars to 111M. Max rises from 34M to 76M as Warner stacks its service under the HBO brand umbrella. Prime Video keeps compounding inside Amazon’s ecosystem, moving from 90M to 110M—because Prime isn’t just a video app, it’s a whole membership engine.\n\nThen 2022—this is the turn. Netflix doesn’t just hold; it grows to 220M while the industry starts bumping into churn, price sensitivity, and account-sharing crackdowns. Disney+ jumps to 150M in 2022… but it’s the last “easy” year. In 2023 Disney+ hits 161M, while Max passes 95M and Prime Video accelerates to 135M. The message is clear: growth is getting harder, so platforms pivot to ads, bundling, and tighter funnels.\n\nBy 2024, the chart race gets brutal. Netflix surges to 260M. Disney+ slips to 150M. Max hovers near 98M. Prime Video rises to 145M. And by 2025, Netflix pushes to 275M while Disney+ stabilizes around 155M—proving that the winner isn’t the flashiest launch… it’s the platform that masters retention and monetization.\n\n🔥 If Netflix is the marathon leader and Disney+ is the slowdown story, what do you think happens next: will ad-tier growth re-ignite Disney+, or will Netflix keep pulling away?\n\nFollow for more chart-race timelines—and tell me your pick in the comments.",
+  "facebook_caption": "Streaming didn’t just “grow”—it recalibrated. This timeline comparison tracks subscriber totals for Netflix, Disney+, Max, and Amazon Prime Video from 2019 to 2025, illustrating how the early launch surge (2020–2021) gave way to retention and monetization pressure.\n\nKey turning points: Netflix’s consistent expansion (167M in 2019 to 275M in 2025) contrasts with Disney+’s rapid rise (26M to 161M by 2023) followed by slowdown (150M in 2024, 155M in 2025). Max shows gradual, steadier progress (34M to 105M), while Prime Video benefits from Amazon’s membership flywheel (90M to 155M). The “price war” era effectively became a fight over churn control, ad-supported tiers, and bundle economics.\n\nDo you think ad tiers ultimately stabilize the market, or will premium fatigue keep rewarding the biggest ecosystems?\n\nHashtag pointers: streaming wars, subscriber trends, ad-supported growth, and churn/retention strategy.",
+  "threads_caption": "Streaming wars, but make it about *retention* 😅\n\n2019–2021 was pure momentum (everyone stacking subs). Then 2022–2025 is when the bills come due: Disney+ growth cools, Netflix keeps climbing, Max steadies, and Prime Video keeps compounding.\n\nIf you had to bet—who’s your long-term winner from this lineup?",
+  "twitter_caption": "Streaming got competitive fast: Netflix keeps climbing (275M in 2025) while Disney+ stalls (155M). Ads + retention > launch hype. Who wins next?",
   "hashtags": [
-    "#cloudcomputing",
-    "#aws",
-    "#azure",
-    "#googlecloud",
-    "#technews",
-    "#ai",
-    "#aiinfrastructure",
-    "#enterprisesoftware",
-    "#finops",
-    "#datacenters",
-    "#cio",
-    "#cto",
-    "#digitaltransformation",
-    "#devops",
-    "#machinelearning",
-    "#bigtech",
-    "#markettrends",
+    "#netflix",
+    "#disneyplus",
+    "#hbo",
+    "#max",
+    "#primevideo",
+    "#streamingwar",
+    "#streaming",
+    "#subscribergrowth",
+    "#cordcutting",
+    "#adsupported",
+    "#churn",
+    "#accountsharing",
+    "#streamingstrategy",
+    "#contentspending",
+    "#economics",
+    "#mediaindustry",
+    "#techtrends",
     "#chartrace",
-    "#businessstory",
-    "#techeconomics",
-    "#publiccloud",
-    "#infrastructure",
-    "#saas",
-    "#platforms",
-    "#compute",
-    "#gpu",
-    "#costoptimization",
-    "#cloudstrategy",
-    "#innovation",
-    "#techcompetition"
+    "#dataviz",
+    "#videotrends",
+    "#entertainment",
+    "#bingewatching",
+    "#globalstreaming",
+    "#marketshare",
+    "#digitalmedia",
+    "#svod",
+    "#ott",
+    "#cordcutters",
+    "#thestreamingfight",
+    "#pricewar"
   ]
 }
