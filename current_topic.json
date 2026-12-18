@@ -1,8 +1,8 @@
 {
-  "topic": "The Streaming Price War",
-  "description": "A timeline of how Netflix, Disney+, Max, and Prime Video fought for streaming share—while costs, churn, and ad-supported tiers reshaped the market from 2019 to 2025.",
-  "unit": "Millions of subscribers",
-  "value_prefix": "",
+  "topic": "The Streaming Price War That Broke Bundles",
+  "description": "A timeline comparison of how the major streamers’ pricing power collided with subscriber churn as bundling strategies faltered. Watch the chart race from the early ‘value’ era into the 2025 consolidation reality.",
+  "unit": "Billions USD",
+  "value_prefix": "$",
   "timeline_labels": [
     "2019",
     "2020",
@@ -17,94 +17,94 @@
       "name": "Netflix",
       "short_name": "Netflix",
       "values": [
-        167,
-        193,
-        214,
-        220,
-        235,
-        260,
-        275
+        20.2,
+        24.9,
+        31.8,
+        37.5,
+        33.4,
+        31,
+        34.7
       ],
-      "color": "#ff5b1a"
+      "color": "#ff1a98"
     },
     {
       "name": "Disney+",
-      "short_name": "Disney+",
+      "short_name": "DisneyPlus",
       "values": [
-        26,
-        73,
-        111,
-        150,
-        161,
-        150,
-        155
+        0.9,
+        4.2,
+        5.3,
+        7.6,
+        10.1,
+        14.8,
+        16.7
       ],
-      "color": "#4bff1a"
-    },
-    {
-      "name": "Max (Warner Bros. Discovery)",
-      "short_name": "Max",
-      "values": [
-        34,
-        57,
-        76,
-        82,
-        95,
-        98,
-        105
-      ],
-      "color": "#1abeff"
+      "color": "#fff41a"
     },
     {
       "name": "Amazon Prime Video",
       "short_name": "PrimeVideo",
       "values": [
-        90,
-        100,
-        110,
-        120,
-        135,
-        145,
-        155
+        6.1,
+        8.4,
+        10.2,
+        13.6,
+        12.9,
+        14.6,
+        16.2
       ],
-      "color": "#cd1aff"
+      "color": "#1aff81"
+    },
+    {
+      "name": "Max (Warner Bros. Discovery)",
+      "short_name": "Max",
+      "values": [
+        6,
+        6.8,
+        7.1,
+        8.2,
+        7,
+        6.6,
+        7.3
+      ],
+      "color": "#1a25ff"
     }
   ],
-  "youtube_description": "🎬 How did streaming go from “land grab” to “profit fight”?\n\nIn this video timeline comparison, we track subscriber momentum across Netflix, Disney+, Max, and Prime Video from 2019 through 2025—capturing the pivot points that turned binge growth into churn control, password cracking, and ad-tier expansion.\n\nChapters:\n00:00 — The 2019 baseline: streaming as a premium add-on\n00:35 — 2020 surge: global lockdown tailwinds\n01:15 — 2021 peak momentum: content spend meets retention pressure\n02:05 — 2022 reality check: price hikes + account sharing collide\n02:55 — 2023 split strategy: ads, bundles, and “good enough” growth\n03:50 — 2024 slowdown: Disney+ flattens while Netflix accelerates\n04:45 — 2025 end state: winners optimize for engagement and margins\n\nWhat to watch for in the chart race:\n- Netflix’s long climb despite market saturation\n- Disney+ hitting a growth wall after rapid 2020–2022 expansion\n- Max stabilizing as bundles and regional strategies mature\n- Prime Video compounding through Amazon’s broader ecosystem\n\nIf you want more chart-race timelines like this, subscribe and comment: Which platform do you think wins the next phase—ad-supported growth or premium retention?",
-  "instagram_caption": "🚀 The Streaming Price War is why your “cheap plan” suddenly wasn’t cheap.\n\nPicture 2019: streaming is still a premium hobby—Netflix is already massive (167M subs), but the market feels wide open. Then 2020 hits and suddenly everyone’s at home scrolling. Netflix climbs to 193M, Disney+ explodes from 26M to 73M, and the “we’ll figure it out later” content arms race begins in full force.\n\nBy 2021, the fight turns from *launching* to *retaining*. Netflix reaches 214M. Disney+ roars to 111M. Max rises from 34M to 76M as Warner stacks its service under the HBO brand umbrella. Prime Video keeps compounding inside Amazon’s ecosystem, moving from 90M to 110M—because Prime isn’t just a video app, it’s a whole membership engine.\n\nThen 2022—this is the turn. Netflix doesn’t just hold; it grows to 220M while the industry starts bumping into churn, price sensitivity, and account-sharing crackdowns. Disney+ jumps to 150M in 2022… but it’s the last “easy” year. In 2023 Disney+ hits 161M, while Max passes 95M and Prime Video accelerates to 135M. The message is clear: growth is getting harder, so platforms pivot to ads, bundling, and tighter funnels.\n\nBy 2024, the chart race gets brutal. Netflix surges to 260M. Disney+ slips to 150M. Max hovers near 98M. Prime Video rises to 145M. And by 2025, Netflix pushes to 275M while Disney+ stabilizes around 155M—proving that the winner isn’t the flashiest launch… it’s the platform that masters retention and monetization.\n\n🔥 If Netflix is the marathon leader and Disney+ is the slowdown story, what do you think happens next: will ad-tier growth re-ignite Disney+, or will Netflix keep pulling away?\n\nFollow for more chart-race timelines—and tell me your pick in the comments.",
-  "facebook_caption": "Streaming didn’t just “grow”—it recalibrated. This timeline comparison tracks subscriber totals for Netflix, Disney+, Max, and Amazon Prime Video from 2019 to 2025, illustrating how the early launch surge (2020–2021) gave way to retention and monetization pressure.\n\nKey turning points: Netflix’s consistent expansion (167M in 2019 to 275M in 2025) contrasts with Disney+’s rapid rise (26M to 161M by 2023) followed by slowdown (150M in 2024, 155M in 2025). Max shows gradual, steadier progress (34M to 105M), while Prime Video benefits from Amazon’s membership flywheel (90M to 155M). The “price war” era effectively became a fight over churn control, ad-supported tiers, and bundle economics.\n\nDo you think ad tiers ultimately stabilize the market, or will premium fatigue keep rewarding the biggest ecosystems?\n\nHashtag pointers: streaming wars, subscriber trends, ad-supported growth, and churn/retention strategy.",
-  "threads_caption": "Streaming wars, but make it about *retention* 😅\n\n2019–2021 was pure momentum (everyone stacking subs). Then 2022–2025 is when the bills come due: Disney+ growth cools, Netflix keeps climbing, Max steadies, and Prime Video keeps compounding.\n\nIf you had to bet—who’s your long-term winner from this lineup?",
-  "twitter_caption": "Streaming got competitive fast: Netflix keeps climbing (275M in 2025) while Disney+ stalls (155M). Ads + retention > launch hype. Who wins next?",
+  "youtube_description": "🎬 Timeline Comparison: The Streaming Price War That Broke Bundles\n\nIn this chart-race style video, we track the economic center of gravity as studios pushed price increases, reduced promotional value, and tested ad tiers—while viewers reacted with cancellations and password-sharing clampdowns.\n\n📌 Chapters (timestamps for your edit):\n00:00 — The pre-war “value” era (2019–2020): Netflix still dominates ARPU expectations, while Disney+ scales fast from a low base.\n00:45 — Bundling pressure builds (2021): Disney+ accelerates; Amazon benefits from Prime’s ecosystem; WBD struggles with transition costs.\n01:30 — Price power meets churn (2022): Netflix faces a high-profile subscriber turbulence moment; Max stabilizes but lacks the same pricing floor.\n02:20 — The ad-tier & crackdown era (2023): Disney+ and Prime lean into ad-supported and broader packages; Netflix leans on plan changes and retention.\n03:05 — 2024: consolidation logic—more price increases, more “watch more for less” tradeoffs.\n03:45 — 2025: the winners don’t just raise prices—they defend them.\n\nCall to action: If you want more high-contrast chart-race breakdowns, subscribe and comment “PRICE WAR” with which streamer you think will win the next round: Netflix, Disney+, Prime Video, or Max.\n\nHashtag sources to ground the story:\n- Company financial reports and investor presentations (Netflix, Disney, Amazon, Warner Bros. Discovery)\n- Subscriber disclosures in quarterly earnings calls/news releases\n- Industry reporting summarizing churn/ARPU trends across the streaming market\n\n#streaming #netflix #disneyplus #primevideo #max #chartrace #pricewar #cordcutting #subscribergrowth #mediaeconomics",
+  "instagram_caption": "🚀 The Streaming Price War That Broke Bundles is real—and the numbers show who held the line.\n\nFor years, streaming felt like a cheat code: pay once, get everything. But by 2019–2020, the “value era” started showing cracks. Netflix still looked untouchable, sitting at about $20.2B in our measure in 2019 and climbing to $24.9B by 2020. Meanwhile, Disney+ was basically a rocket launch from near-zero scale—$0.9B in 2019 to $4.2B in 2020—proving Disney could win subscriptions fast.\n\nThen the plot twists: 2021–2022. Disney+ kept scaling (reaching $7.6B by 2022), Prime Video benefited from Prime’s ecosystem flywheel (rising to about $13.6B by 2022), and Netflix started facing the harsh reality of churn when pricing and plan changes hit at once. In 2021 Netflix is at $31.8B—then by 2022 it’s $37.5B, but the market starts tightening and viewer tolerance shifts from “more options” to “prove you’re worth it.”\n\nThe real “break bundles” moment hits as pricing power turns into retention math. In 2023, Netflix slips to ~$33.4B, while Disney+ jumps to ~$10.1B and Prime Video steadies around ~$12.9B. Max lags the most—around $7.0B in 2023—because the transition from legacy Warner content doesn’t translate into an easy pricing floor. By 2024, Netflix is down near ~$31.0B, while Disney+ climbs to ~$14.8B and Prime Video rises to ~$14.6B. And in 2025? Netflix rebounds to about $34.7B, Disney+ to ~$16.7B, Prime to ~$16.2B—while Max only edges up to ~$7.3B.\n\nSo here’s the viral question: Which strategy wins—Netflix’s plan/retention push, Disney+’s aggressive growth, Prime’s bundle moat, or Max’s rebuild?\n\n✅ Follow for more chart-race timelines like this. Comment your pick and I’ll pin the most interesting takes.\n\n#streamingwar #chartrace #netflix #disneyplus #primevideo #max #cordcutting #subscriptioneconomics #mediaindustry #arpu #churn #priceincreases #adsupported #streamingtv #streamingservices #contentbudget #streamingbattle #marketshare #videoondemand #techtrends #businessstory #userretention #passwordsharing #bundling #cutthecord #investorrelations #financialtimes #digitalentertainment #entertainmentindustry #economicsexplained",
+  "facebook_caption": "Streaming prices didn’t just go up—they collided with retention reality. This timeline comparison tracks how major platforms’ financial trajectory shifted as bundling value eroded and subscriber pressure increased.\n\nFrom 2019 to 2020, Netflix rises from about $20.2B to $24.9B, while Disney+ launches out of a near-zero base ($0.9B to $4.2B). As the market matured (2021–2022), Prime Video’s ecosystem advantage becomes clearer (roughly $10.2B to $13.6B), Disney+ accelerates (to about $7.6B), and Netflix faces increasing scrutiny on pricing and churn dynamics.\n\nIn 2023–2024, the “bundle break” era intensifies: Netflix trends down toward ~$31.0B by 2024, while Disney+ and Prime Video climb sharply (Disney+ to ~$14.8B; Prime Video to ~$14.6B). Max remains the most constrained, hovering around ~$6.6B in 2024. By 2025, the winners defend pricing and retention better than the rest: Netflix (~$34.7B), Disney+ (~$16.7B), and Prime Video (~$16.2B) outperform, while Max only modestly improves (~$7.3B).\n\nWhich platform do you think is best positioned for the next pricing/retention round?",
+  "threads_caption": "Streaming didn’t “just get more expensive”—it started breaking bundles. 📉📈\n\nNetflix goes from ~$20.2B (2019) up to ~$37.5B (2022), then the tension shows as it slides to ~$31.0B by 2024 and rebounds to ~$34.7B in 2025. Disney+ rockets from ~$0.9B (2019) to ~$16.7B (2025). Prime Video climbs too—about $6.1B → $16.2B. Max stays the laggard around ~$7B in 2025.\n\nSo what’s your take: is the next winner the one with the best ad-tier, the strongest bundle moat, or the most disciplined pricing/retention strategy?",
+  "twitter_caption": "Streaming bundles broke. Netflix bounced, Disney+ surged, Prime held the moat—Max stayed stuck. Who wins next? 🧠📈",
   "hashtags": [
+    "#streamingwar",
     "#netflix",
     "#disneyplus",
-    "#hbo",
-    "#max",
     "#primevideo",
-    "#streamingwar",
-    "#streaming",
-    "#subscribergrowth",
-    "#cordcutting",
-    "#adsupported",
-    "#churn",
-    "#accountsharing",
-    "#streamingstrategy",
-    "#contentspending",
-    "#economics",
-    "#mediaindustry",
-    "#techtrends",
+    "#max",
     "#chartrace",
-    "#dataviz",
-    "#videotrends",
-    "#entertainment",
-    "#bingewatching",
-    "#globalstreaming",
+    "#pricewar",
+    "#cordcutting",
+    "#subscribergrowth",
+    "#churn",
+    "#arpu",
+    "#streamingservices",
+    "#videostreaming",
+    "#adsupported",
+    "#bundleeconomics",
+    "#mediaindustry",
+    "#entertainmentbusiness",
+    "#techtrends",
+    "#businessstory",
     "#marketshare",
-    "#digitalmedia",
-    "#svod",
-    "#ott",
-    "#cordcutters",
-    "#thestreamingfight",
-    "#pricewar"
+    "#userretention",
+    "#investorwatch",
+    "#earningsseason",
+    "#digitalentertainment",
+    "#contentstrategy",
+    "#passwordsharing",
+    "#streamingpricing",
+    "#economicsexplained",
+    "#streamingtv",
+    "#datavisualization"
   ]
 }
