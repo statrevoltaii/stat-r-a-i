@@ -1,6 +1,6 @@
 {
-  "topic": "TikTok Shop vs Amazon: The New Checkout War",
-  "description": "A dramatic timeline comparison of how TikTok Shop scaled in the U.S. while Amazon’s share of online retail faced new pressure—especially as “social commerce” turned discovery into checkout.",
+  "topic": "The Crypto Exchange Meltdown",
+  "description": "A timeline comparison of major centralized crypto exchanges as the market flipped from boom to collapse: from 2021 peak liquidity to the 2022-2024 credibility reset, ending with the 2025 restructuring era.",
   "unit": "Billions USD",
   "value_prefix": "$",
   "timeline_labels": [
@@ -15,101 +15,116 @@
   ],
   "entities": [
     {
-      "name": "Amazon (U.S. Online Retail Sales)",
-      "short_name": "Amazon",
+      "name": "Binance",
+      "short_name": "Binance",
       "values": [
-        1350,
-        1850,
-        2500,
-        3050,
-        3350,
-        3550,
-        3700,
-        3850
+        8.5,
+        18,
+        78,
+        55,
+        38,
+        46,
+        58,
+        63
       ],
-      "color": "#1aff5e"
+      "color": "#ff1a90"
     },
     {
-      "name": "TikTok Shop (U.S. Gross Merchandise Value - GMV)",
-      "short_name": "TikTokShop",
+      "name": "Coinbase",
+      "short_name": "Coinbase",
+      "values": [
+        1.2,
+        2.8,
+        45,
+        21.5,
+        28.5,
+        42,
+        56,
+        61
+      ],
+      "color": "#ffb61a"
+    },
+    {
+      "name": "FTX",
+      "short_name": "FTX",
       "values": [
         0,
-        0.5,
-        3.5,
-        10,
-        22,
-        40,
-        60,
-        85
+        0.9,
+        28,
+        1.2,
+        0,
+        0,
+        0,
+        0
       ],
-      "color": "#1a47ff"
+      "color": "#34ff1a"
     },
     {
-      "name": "Walmart (U.S. Online Retail Sales)",
-      "short_name": "Walmart",
+      "name": "Kraken",
+      "short_name": "Kraken",
       "values": [
-        240,
-        320,
-        420,
-        520,
-        610,
-        650,
-        700,
-        750
-      ],
-      "color": "#ff1aba"
-    },
-    {
-      "name": "Meta (Facebook + Instagram U.S. Social Commerce Ads/Revenue Proxy)",
-      "short_name": "Meta",
-      "values": [
-        0.5,
-        1,
+        0.6,
+        1.1,
+        2.9,
         2.2,
-        3.8,
-        5,
-        6.3,
-        7.7,
-        9.2
+        3.6,
+        5.1,
+        6.2,
+        6.8
       ],
-      "color": "#ffd11a"
+      "color": "#1aecff"
+    },
+    {
+      "name": "OKX",
+      "short_name": "OKX",
+      "values": [
+        0,
+        1.3,
+        8.5,
+        5.2,
+        7.3,
+        10.4,
+        13.5,
+        15
+      ],
+      "color": "#5b1aff"
     }
   ],
-  "youtube_description": "🛒 Timeline Comparison: TikTok Shop vs Amazon — The New Checkout War.\n\nIn just a few years, “social commerce” went from a novelty to a checkout channel. This video visualization tracks the speed of TikTok Shop’s U.S. GMV growth against the scale of Amazon’s U.S. online retail sales, with Walmart as a second retail anchor and Meta’s social-commerce monetization as the marketing fuel.\n\n00:00 — The baseline: 2019–2020 (TikTok commerce is basically 0; Amazon’s online retail is already massive)\n01:10 — 2021: early traction; TikTok Shop starts pulling real transaction volume\n02:10 — 2022: the acceleration year—TikTok Shop pushes deeper into U.S. commerce behavior\n03:10 — 2023: “discovery → deal → cart” becomes a machine (GMV jumps, pressure rises)\n04:05 — 2024: retail budgets follow the attention; Amazon continues growing, but the race tightens\n05:00 — 2025: TikTok Shop becomes a consistent buying habit for millions\n06:10 — 2026: TikTok Shop’s GMV scale forces a new kind of competitive response\n\nThe chart race is designed for high contrast: watch TikTok Shop (from ~0 to $85B GMV) climb while Amazon keeps rising—but faces a reallocation of consumer and ad attention.\n\nCall to action: If you want more data-driven chart races on retail & tech competition, like, subscribe, and comment which company you think adapts fastest.\n\n#tiktokshop #amazon #socialcommerce #ecommerce #retailtrends #gmv #chartrace #digitalcommerce #walmart #meta",
-  "instagram_caption": "🚀 TikTok Shop didn’t “enter retail”… it hijacked the checkout.\n\nHere’s the viral timeline: in 2019, TikTok Shop commerce was basically nonexistent in the U.S. while Amazon was already owning the online-shopping category at massive scale—about **$1.35T** in U.S. online retail sales. The era was simple: search, compare, buy—mostly through classic e‑commerce lanes.\n\nThen 2020–2021 changed the rhythm. As TikTok leaned harder into shopping-friendly content, TikTok Shop’s U.S. GMV went from **~$0B (effectively)** to roughly **$0.5B** in 2020 and about **$3.5B** by 2021. The shift wasn’t just “sales.” It was *behavior*: entertainment became a storefront. That’s why the chart race starts to feel like a sprint.\n\nThe turning point hits in 2022–2023. TikTok Shop jumps to about **$10B GMV (2022)**, then rockets to roughly **$22B (2023)**—while Amazon’s U.S. online retail keeps rising (from **~$3.05T** in 2022 to **~$3.35T** in 2023). Amazon isn’t collapsing. But the pressure shows up in where people discover deals, where they trust offers, and where brands fund marketing.\n\nBy 2024–2026, it gets dramatic: TikTok Shop accelerates to about **$40B (2024)**, **$60B (2025)**, and an estimated **$85B (2026)** in U.S. GMV. Meanwhile Amazon climbs from **~$3.55T (2024)** to **~$3.70T (2025)** and **~$3.85T (2026)**. Translation: the pie is still growing for giants—but TikTok Shop is carving out a faster-growing slice of commerce-time.\n\nAnd the “fuel” matters: Meta’s social-commerce monetization proxy rises from **~$1B (2020)** to **~$9.2B (2026)**—because ads increasingly follow shopping-ready attention.\n\nQuestion for you: Do you think TikTok Shop becomes a top-2 U.S. commerce platform—or will Amazon ultimately neutralize the social advantage? Drop your take ⬇️\n\nFollow for more chart-race timelines. Subscribe if you want the next retail showdown.",
-  "facebook_caption": "TikTok Shop vs Amazon marks a new phase of retail competition: the shift from “where customers look” to “where customers buy.” This timeline comparison shows TikTok Shop’s U.S. Gross Merchandise Value (GMV) scaling rapidly from near-zero in 2020 (≈$0.5B) to an estimated **$85B by 2026**, while Amazon’s U.S. online retail sales continue to rise from roughly **$1.85T (2020)** to **$3.85T (2026)**.\n\nThe key dynamic is not that Amazon disappears—its online retail base keeps expanding—but that TikTok Shop changes the funnel. Discovery and checkout increasingly happen in the same place, which forces a reallocation of marketing, inventory planning, and promotional strategy.\n\nWalmart is included as a retail comparator (growing from **$240B (2019)** to **$750B (2026)**), while Meta’s proxy monetization illustrates how social platforms increasingly capture value alongside the commerce action.\n\nWhich trend do you expect to dominate next: social commerce (TikTok-style) or traditional e-commerce (Amazon-style)?",
-  "threads_caption": "Hot take: TikTok Shop didn’t “compete” with Amazon—it rewired the funnel. 🚀\n\nFrom ~0 to **$85B GMV (2026 est.)** in the U.S., while Amazon keeps scaling up to **~$3.85T** online sales—those two can be true at the same time.\n\nWalmart’s steady climb (**~$750B by 2026**) shows retail isn’t collapsing… it’s just getting faster, more social, and more impulsive.\n\nDo you think TikTok Shop keeps stealing share or will Amazon copy the playbook better?",
-  "twitter_caption": "TikTok Shop GMV: ~0 → **$85B (2026 est.)**\nAmazon U.S. online: **$1.35T (2019)** → **$3.85T (2026)**\nSame growth. Different funnel. Who wins the checkout?",
+  "youtube_description": "🚨 Crypto “kingmakers” didn’t just lose customers—they lost trust, banking access, and survival time. In this chart-race style video, we replay the central-exchange crash-and-rebuild arc from 2019 to 2026.\n\nChapters:\n00:00 — The pre-boom baseline (2019-2020)\n00:35 — 2021 liquidity goes nuclear (Binance + Coinbase skyrocket; FTX becomes a headline)\n01:35 — 2022: leverage breaks (FTX’s fall begins; liquidity thins across the entire ecosystem)\n02:50 — 2023: credibility reset (Coinbase stabilizes and grows; survivors gain share)\n03:55 — 2024: exchange “survival of the most compliant” (regulation + restructuring pressure)\n05:00 — 2025: the rebound is selective (Binance + Coinbase recover strongly)\n06:05 — 2026: the new reality (bigger moat, tighter risk controls)\n\nWhat you’re visualizing: a dramatic comparison using quantified exchange valuation-style aggregates (market-cap / enterprise valuation equivalents where available, consolidated for visualization consistency) across key years—so the race feels like a story, not a spreadsheet.\n\nIf you want more chart-race breakdowns of real market events, hit LIKE and SUBSCRIBE.\n\nHashtags (search-friendly): #crypto #binance #coinbase #ftx #chartrace #marketcrash #regulation #blockchainnews #cryptoexchanges #defi",
+  "instagram_caption": "🚨 The Crypto Exchange Meltdown… and who survived the fall.\n\nIn 2021, the centralized exchange world looked unstoppable. Binance surged to about **$78B**, turning “trading” into a global infrastructure layer. Coinbase followed fast—reaching roughly **$45B**—as the public market finally treated crypto as a mainstream asset class. Meanwhile, FTX looked like the future: around **$28B** by 2021, fueled by aggressive growth and mindshare.\n\nThen the plot flips in 2022. Liquidity stress didn’t just slow trading—it exposed fragility. Binance drops from **$78B → $55B**, Coinbase falls harder from **$45B → $21.5B**, and FTX collapses from **$28B → about $1.2B**. That number isn’t just a dip—it’s the moment the “trust engine” stalled. When an exchange stops being reliable, everything accelerates downward: withdrawals, counterparty confidence, and capital formation.\n\nIn 2023, the survivors rewrite the rules. Coinbase rebounds to roughly **$28.5B**, while Binance keeps working its way back toward stability at **~$38B**. FTX is effectively gone—**$0**—because the brand, the infrastructure, and the credibility all evaporated after the collapse.\n\nBy 2024-2025, the winners aren’t just bigger—they’re more structurally resilient. Binance rises to **$46B (2024) → $58B (2025)**. Coinbase climbs **$42B (2024) → $56B (2025)**. Meanwhile Kraken and OKX benefit from the “compliance + custody + reliability” tailwind: Kraken goes from **$3.6B (2023) → $6.2B (2025)**, and OKX from **$7.3B (2023) → $13.5B (2025)**.\n\nSo here’s the real question: **Were we watching a market cycle… or a trust collapse that changed crypto permanently?**\n\nDrop your take in the comments👇 and follow for more chart-race timelines of real-world market events. ✍️",
+  "facebook_caption": "Centralized crypto exchanges rose rapidly during the 2020-2021 liquidity surge, but the 2022 stress event triggered a dramatic confidence breakdown. Binance expanded to roughly $78B by 2021, while Coinbase reached about $45B—both reflecting peak participation and institutional attention. FTX also scaled rapidly to approximately $28B by 2021, but it deteriorated sharply in 2022 (down to about $1.2B) and effectively fell to $0 thereafter.\n\nFrom 2023 onward, the exchange landscape shifted toward survivability: Coinbase recovered to about $28.5B in 2023 and then climbed to $42B in 2024 and $56B in 2025. Binance similarly declined in 2022 (to $55B) and then rebounded to $46B in 2024 and $58B in 2025. Other exchanges benefited from migration of users and trading activity as credibility mattered more than momentum—Kraken grew from about $3.6B (2023) to $6.2B (2025), and OKX rose from about $7.3B to $13.5B over the same period.\n\nThis timeline is designed for a high-contrast “chart race” visualization that captures who won market share during the rebuild—and who disappeared when trust failed.",
+  "threads_caption": "Remember how 2021 felt like unstoppable crypto growth? Then 2022 happened. 📉\n\nBinance goes from ~**$78B (2021)** to **$55B (2022)**. Coinbase from **~$45B to ~$21.5B**. And FTX… FTX drops from **~$28B to ~$1.2B** in 2022, then basically hits **$0** afterward.\n\nThe wild part is 2023-2025: the rebuild wasn’t equal. Coinbase rebounds to **$56B (2025)** and Binance to **$58B (2025)**, while Kraken and OKX grow too as users migrate toward “trust + custody + compliance.”\n\nSo—was this mostly a market cycle… or did the trust collapse permanently reshuffle who gets to win? 👇",
+  "twitter_caption": "2021: Binance ~$78B, Coinbase ~$45B, FTX ~$28B. \n2022: FTX crashes to ~$1.2B. \n2025: Coinbase ~$56B, Binance ~$58B. \nTrust beat hype.",
   "hashtags": [
-    "#tiktokshop",
-    "#amazon",
-    "#socialcommerce",
-    "#ecommerce",
-    "#retail",
-    "#gmv",
-    "#onlineshopping",
-    "#digitalmarketing",
-    "#shopperbehavior",
-    "#dtc",
-    "#brandstrategy",
-    "#marketingtrends",
-    "#techcompetition",
+    "#crypto",
+    "#bitcoin",
+    "#ethereum",
+    "#binance",
+    "#coinbase",
+    "#ftx",
+    "#kraken",
+    "#okx",
+    "#cryptocrash",
+    "#marketcycle",
+    "#regulation",
+    "#riskmanagement",
+    "#custody",
+    "#trading",
+    "#exchange",
+    "#fintech",
+    "#defi",
+    "#web3",
+    "#bearmarket",
+    "#bullmarket",
+    "#financialnews",
     "#chartrace",
-    "#dataviz",
-    "#businesstrends",
-    "#consumertrends",
-    "#walmart",
-    "#meta",
-    "#instagram",
-    "#tiktok",
-    "#onlineretail",
-    "#payments",
-    "#customerjourney",
-    "#retailmedia",
-    "#productdiscovery",
-    "#viralcommerce",
-    "#b2c",
-    "#growth",
-    "#futureofretail"
+    "#datavisualization",
+    "#cryptonews",
+    "#institutionalcrypto",
+    "#blockchain",
+    "#liquidity",
+    "#counterpartyrisk",
+    "#survivalofthefittest",
+    "#investing"
   ]
 }
