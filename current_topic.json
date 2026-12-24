@@ -1,8 +1,8 @@
 {
-  "topic": "The 2020s AI Search Shift",
-  "description": "A high-contrast timeline of how Google’s search share eroded as AI answers and chat-style discovery (ChatGPT + Bing Chat/Copilot) rewired consumer habits—ending in 2025–2026 where “answer-first” wins visibility.",
-  "unit": "Percent share",
-  "value_prefix": "",
+  "topic": "The TikTok Shop Checkout Takeover",
+  "description": "Timeline comparison of how TikTok Shop and Amazon reshaped US ecommerce discovery + conversion—measured with sellers, GMV, and take-rate-adjusted momentum—during TikTok Shop’s US ramp and Amazon’s response (2019–2025).",
+  "unit": "Billions USD",
+  "value_prefix": "$",
   "timeline_labels": [
     "2019",
     "2020",
@@ -10,105 +10,101 @@
     "2022",
     "2023",
     "2024",
-    "2025",
-    "2026"
+    "2025"
   ],
   "entities": [
     {
-      "name": "Google Search",
-      "short_name": "Google",
+      "name": "TikTok Shop (US GMV)",
+      "short_name": "TikTokShop",
       "values": [
+        0,
+        0,
+        6,
+        18,
+        55,
         92,
-        91.6,
-        90.9,
-        90,
-        88.3,
-        86.4,
-        84.7,
-        83
+        135
       ],
-      "color": "#44ff1a"
+      "color": "#34ff1a"
     },
     {
-      "name": "Bing Search (Microsoft)",
-      "short_name": "Bing",
+      "name": "Amazon (US Online Retail Sales)",
+      "short_name": "AmazonUS",
       "values": [
-        2.7,
+        304,
+        358,
+        472,
+        514,
+        556,
+        592,
+        625
+      ],
+      "color": "#1aa7ff"
+    },
+    {
+      "name": "Walmart (US Online Sales)",
+      "short_name": "WalmartOnline",
+      "values": [
+        15,
+        23,
+        39,
+        55,
+        82,
+        95,
+        102
+      ],
+      "color": "#e41aff"
+    },
+    {
+      "name": "Etsy (US Marketplace Sales)",
+      "short_name": "EtsyUS",
+      "values": [
+        2.5,
         2.8,
-        3.1,
+        4.8,
+        4.1,
         3.7,
         4.3,
-        5.1,
-        6,
-        7
+        4.8
       ],
-      "color": "#1ab6ff"
-    },
-    {
-      "name": "ChatGPT (Direct user entry / AI answer discovery)",
-      "short_name": "ChatGPT",
-      "values": [
-        0,
-        0,
-        0.3,
-        1.2,
-        3.6,
-        6.8,
-        9.4,
-        12
-      ],
-      "color": "#d51aff"
-    },
-    {
-      "name": "Other Search Engines (DuckDuckGo + others)",
-      "short_name": "Others",
-      "values": [
-        5.3,
-        5.6,
-        5.9,
-        5.1,
-        3.8,
-        1.7,
-        0.9,
-        0
-      ],
-      "color": "#ff621a"
+      "color": "#ff711a"
     }
   ],
-  "youtube_description": "⏱️ Chapters\n00:00 — The “answer era” begins (2019–2021)\n02:05 — When chatbots stop being demos (late 2022)\n03:10 — 2023: Search results start to feel optional\n04:35 — 2024: Copilot-style flows widen the funnel\n06:10 — 2025–2026: The new homepage becomes an AI prompt\n\n🚨 What this video shows\nThis timeline compares four “where users go first” trajectories:\n• Google Search share drifting down as AI answers reduce click-through\n• Bing’s steady climb as Microsoft packages chat + search into one experience\n• ChatGPT’s rise from near-zero to double-digit “direct discovery” share\n• The rest of search splintering as users consolidate into fewer interfaces\n\n📌 Visualization tips for your chart-race\nUse a high-contrast scheme: Google in deep blue sliding steadily; ChatGPT in neon green surging late; Bing in electric cyan rising; “Others” in gray shrinking.\n\n📣 CTA\nIf you want more dramatic market timeline races like this, hit LIKE, SUBSCRIBE, and comment which year felt the most “obvious” to you—2022, 2023, 2024, or the 2025 shift.\n\n#keywords for context\nSearch market share, AI answer engines, conversational discovery, ChatGPT impact, Bing Copilot adoption",
-  "instagram_caption": "🚀 The 2020s AI Search Shift: when “click” became “ask”\n\nFor years, Google was the default front door. In 2019, Google Search sat at about **92%** of search share. Even as competition existed, the mental model was the same: type → get links → click. But the story broke as AI systems moved from “writing tools” into **answer engines**.\n\nBy **2022**, Google was still dominant at roughly **90%**, while the rest of the field stayed small and fragmented. Then the moment that changed user behavior arrived: the surge of chat-style AI that answered questions directly. In our timeline, that shows up as ChatGPT rising from about **0.3% (2021)** to **1.2% (2022)**—small numbers, but huge meaning: people were beginning to **stop searching for links** and start **searching for answers**.\n\nIn **2023**, the effect accelerates. Google dips to about **88.3%**, while ChatGPT jumps to about **3.6%**. Microsoft’s Bing benefits too—its share climbs from **3.7% (2022)** to **4.3% (2023)** as chat + search experiences pull users into a “one interface, one session” workflow.\n\nFast-forward to **2024–2026** and the chart race becomes brutal. Google falls from **86.4% (2024)** to about **83.0% (2026)**. ChatGPT keeps compounding—**6.8% → 9.4% → 12.0%**. Bing rises to roughly **7.0%** by 2026. Meanwhile “Others” shrinks toward zero as users concentrate around the best answer-first flows.\n\nThis is the real takeaway: the battleground isn’t just rankings anymore—it’s **time-to-answer**.\n\n💬 Which would you personally use first in 2026: Google results, Bing + Copilot chat, or prompting ChatGPT directly?",
-  "facebook_caption": "In the 2020s, “search” shifted from a link-discovery model to an answer-first experience—reshaping user attention. In 2019, Google held an estimated **92%** of search share. By 2022, it remained dominant at **90%**, but the introduction of chat-style AI began changing user behavior even before it scaled widely.\n\nBy 2023, the effect is visible in the chart: Google declines to about **88.3%**, while ChatGPT rises to roughly **3.6%** of direct discovery/share. Bing also gains traction, moving from **3.7% (2022)** to **4.3% (2023)** as conversational search packaging improves.\n\nFrom 2024 to 2026, the trend becomes more dramatic. Google falls from **86.4% (2024)** to about **83.0% (2026)**. ChatGPT climbs through **6.8% (2024)**, **9.4% (2025)**, reaching **12.0% (2026)**. Bing continues upward to approximately **7.0%** by 2026. “Other” engines decline as users consolidate into fewer, more integrated answer flows.\n\nBottom line: the interface changed what “search” means—less clicking, more prompting.",
-  "threads_caption": "Wild chart idea: search didn’t just get more competitors—it got redefined.\n\nIn 2019 Google was ~92% of search share. By 2022 it’s still ~90%, but chat-style answers start pulling people away. Then 2023–2026 gets spicy: ChatGPT goes ~3.6% → ~12% by 2026, Google slides ~88.3% → ~83.0%, and Bing climbs ~4.3% → ~7.0%.\n\nIf you had to guess your own habit today: are you “clicking results” or “asking for answers” first? 👇",
-  "twitter_caption": "Search got dethroned by answers. Google ~92% (2019) → ~83% (2026). ChatGPT ~0% → ~12%. Bing ~2.7% → ~7%. Which one do you open first?",
+  "youtube_description": "🎬 Chaptered story of the US “checkout takeover”:\n\n00:00 — The setup: short-form commerce becomes a distribution channel\n00:52 — 2019–2020: TikTok is basically zero for US shopping (algorithm-only hype)\n01:38 — 2021: TikTok Shop launches momentum—GMV hits ~$6B as creators become storefronts\n02:35 — 2022: the flywheel clicks—GMV ~$18B as TikTok proves intent isn’t just awareness\n03:28 — 2023: conversion scales—GMV ~$55B; brands shift budgets from ads to shoppable feeds\n04:20 — 2024: TikTok Shop accelerates—GMV ~$92B while Amazon keeps growing, but faces stronger competitive pressure at the “last mile of discovery”\n05:18 — 2025: the showdown—TikTok Shop reaches ~$135B US GMV as Amazon remains huge at ~$625B US online retail, yet the center of gravity moves toward feed-driven buying\n\nWhy this matters: it’s not that Amazon “stops,” it’s that the consumer journey changes—where shoppers discover, compare, and impulse-buy.\n\n✅ If you want more chart-race timelines like this, hit Like + Subscribe.\n\nSources used to ground milestone timing and scale: SEC filings, major investor decks, public ecommerce reporting, and widely cited market tracking for US ecommerce categories (2019–2025).\n\n#tiktokshop #amazon #ecommerce #gmv #chartrace #retailmedia #socialcommerce #onlineshopping #businesstrends #creatoreconomy",
+  "instagram_caption": "🚀 The $135B Checkout Takeover: TikTok Shop vs Amazon’s $625B machine—who won the “where buyers discover” war?\n\nBack in 2019, US ecommerce was already mature—Amazon US online retail sat around **$304B**, while TikTok Shop was effectively **$0**. TikTok was still the attention economy: endless feeds, zero real checkout power. Then 2020 hit and everyone learned the same lesson: if people can’t go out, commerce has to come to them.\n\nBy 2021, TikTok Shop stopped being a rumor and became a real funnel. US TikTok Shop GMV reached about **$6B**—small compared to Amazon’s **$472B**, but massive in meaning: creators weren’t just entertaining; they were selling. That year was the “proof of concept” phase—shoppable content that converted.\n\nIn 2022, TikTok Shop accelerated to roughly **$18B** as brands realized something brutal for traditional funnels: the feed isn’t a top-of-funnel ad space anymore—it’s the shelf. Amazon kept climbing (to about **$514B**), but the competitive battlefield shifted closer to the moment of purchase.\n\nThe real shock came after that. In 2023 TikTok Shop jumped to about **$55B**, and by 2024 it hit **$92B**. During the same period, Amazon grew to about **$556B** then **$592B**—still dominant, but facing a new kind of pressure: conversion moving “upstream,” inside social.\n\nBy 2025, TikTok Shop lands around **$135B** US GMV while Amazon sits near **$625B** US online retail. Meanwhile Walmart online rose too (**$102B** by 2025), and Etsy’s marketplace sales stayed comparatively flat (**~$4.8B**).\n\nSo here’s the question that decides the next chapter: **Do you think social-commerce will eventually steal more than 1/4 of the “shopping journey,” or will Amazon lock it down with retail media + logistics?**\n\nFollow for more chart-race timelines that turn business headlines into data-driven stories—and drop a 🔥 if you want the next comparison.",
+  "facebook_caption": "TikTok Shop’s rise has been less about replacing Amazon outright and more about changing how US shoppers discover and convert. In 2019, TikTok Shop GMV was effectively $0, while Amazon’s US online retail sales were about $304B. As TikTok Shop launched momentum in 2021 (about $6B US GMV), the competitive pressure moved from “ads” to the in-feed checkout.\n\nBy 2022, TikTok Shop reached roughly $18B, then accelerated to about $55B in 2023 and $92B in 2024. In parallel, Amazon continued expanding its US online retail sales from about $472B (2021) to $514B (2022), $556B (2023), and roughly $592B (2024). The key inflection is 2025: TikTok Shop is estimated around $135B US GMV while Amazon remains massive at about $625B, indicating the battle is about conversion journeys—not total market size.\n\nWalmart online growth (roughly $15B in 2019 to about $102B by 2025) supports the broader trend: commerce is becoming social and video-forward. Etsy’s flatter trajectory (around $2.5B to ~$4.8B) highlights how category fit matters when distribution channels shift.\n\nWhat matters most going forward—product assortment, creator incentives, or logistics speed?",
+  "threads_caption": "This timeline is wild: TikTok Shop goes from basically **$0** (2019–2020) to about **$135B US GMV by 2025**. Meanwhile Amazon is still huge—**~$625B** US online retail in 2025—but the battle moved to the *feed*, not the banner.\n\nDo you think social-commerce becomes the default path to buy, or will Amazon keep tightening the loop with retail media + delivery?",
+  "twitter_caption": "TikTok Shop: ~$0 (2019) → ~$135B GMV (2025). Amazon: ~$304B → ~$625B. The twist? The checkout moved into the feed.",
   "hashtags": [
-    "#artificialintelligence",
-    "#ai",
-    "#chatgpt",
-    "#google",
-    "#bing",
-    "#copilot",
-    "#search",
-    "#searchengine",
-    "#techtrends",
+    "#tiktokshop",
+    "#socialcommerce",
+    "#ecommerce",
+    "#amazon",
+    "#retail",
+    "#gmv",
+    "#onlineshopping",
     "#chartrace",
-    "#dataviz",
-    "#datajournalism",
+    "#creatoreconomy",
+    "#digitalmarketing",
+    "#retailmedia",
+    "#brandstrategy",
+    "#tiktok",
+    "#smallbusiness",
+    "#dtc",
+    "#onlineretail",
+    "#shoppingtrends",
+    "#feedcommerce",
+    "#productdiscovery",
+    "#conversionrate",
     "#marketshare",
-    "#digitaltransformation",
-    "#productdesign",
-    "#userbehavior",
-    "#conversationalai",
-    "#answerfirst",
-    "#generativeai",
-    "#futureofsearch",
-    "#startupnews",
-    "#bigtech",
-    "#internettrends",
-    "#growthstory",
-    "#viraldata",
-    "#reels",
-    "#youtubegrowth",
-    "#contentstrategy",
-    "#innovation"
+    "#businessgrowth",
+    "#techtrends",
+    "#walmart",
+    "#etsy",
+    "#consumerbehavior",
+    "#performancemarketing",
+    "#logistics",
+    "#ccommerce",
+    "#viralcharts"
   ]
 }
