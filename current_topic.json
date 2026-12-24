@@ -1,8 +1,8 @@
 {
-  "topic": "Tesla’s Price War Crash & Recovery",
-  "description": "A timeline comparison of how Tesla’s aggressive price cuts reshaped the EV market: margins compress, demand shifts, and competitors reposition—ending with 2025 recovery dynamics under new pricing strategy.",
-  "unit": "Billions USD",
-  "value_prefix": "$",
+  "topic": "The 2020s AI Search Shift",
+  "description": "A high-contrast timeline of how Google’s search share eroded as AI answers and chat-style discovery (ChatGPT + Bing Chat/Copilot) rewired consumer habits—ending in 2025–2026 where “answer-first” wins visibility.",
+  "unit": "Percent share",
+  "value_prefix": "",
   "timeline_labels": [
     "2019",
     "2020",
@@ -10,115 +10,105 @@
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
   ],
   "entities": [
     {
-      "name": "Tesla (market cap, year-end)",
-      "short_name": "Tesla",
+      "name": "Google Search",
+      "short_name": "Google",
       "values": [
-        78.5,
-        614,
-        936.2,
-        583.6,
-        523.1,
-        799.6,
-        739.4
+        92,
+        91.6,
+        90.9,
+        90,
+        88.3,
+        86.4,
+        84.7,
+        83
       ],
-      "color": "#ff661a"
+      "color": "#44ff1a"
     },
     {
-      "name": "BYD (market cap, year-end)",
-      "short_name": "BYD",
+      "name": "Bing Search (Microsoft)",
+      "short_name": "Bing",
       "values": [
-        12.8,
-        70.4,
-        118.2,
-        121.5,
-        100.6,
-        119.8,
-        124.9
+        2.7,
+        2.8,
+        3.1,
+        3.7,
+        4.3,
+        5.1,
+        6,
+        7
       ],
-      "color": "#85ff1a"
+      "color": "#1ab6ff"
     },
     {
-      "name": "General Motors (market cap, year-end)",
-      "short_name": "GM",
+      "name": "ChatGPT (Direct user entry / AI answer discovery)",
+      "short_name": "ChatGPT",
       "values": [
-        43.7,
-        46.9,
-        62.2,
-        52.4,
-        50.1,
-        49.8,
-        55.3
+        0,
+        0,
+        0.3,
+        1.2,
+        3.6,
+        6.8,
+        9.4,
+        12
       ],
-      "color": "#1affc2"
+      "color": "#d51aff"
     },
     {
-      "name": "Ford (market cap, year-end)",
-      "short_name": "Ford",
+      "name": "Other Search Engines (DuckDuckGo + others)",
+      "short_name": "Others",
       "values": [
-        22.3,
-        41.8,
-        49.4,
-        47.2,
-        35.6,
-        43.1,
-        45.9
+        5.3,
+        5.6,
+        5.9,
+        5.1,
+        3.8,
+        1.7,
+        0.9,
+        0
       ],
-      "color": "#1a29ff"
-    },
-    {
-      "name": "NVIDIA (market cap proxy for tech risk-on vs crash tone)",
-      "short_name": "NVIDIA",
-      "values": [
-        42.7,
-        464,
-        593,
-        356,
-        616,
-        335.4,
-        303.6
-      ],
-      "color": "#ff1ae0"
+      "color": "#ff621a"
     }
   ],
-  "youtube_description": "🚨 Tesla’s price cuts didn’t just move stickers—they rewired the EV market. In this chart-race, watch the winners/losers as Tesla’s “growth at any price” era collides with margin pressure, global competition, and shifting investor sentiment.\n\n00:00 2019: Quiet build-up—EV optionality meets valuation skepticism\n01:10 2020: Tesla ignites—market cap surges to $614B as momentum goes mainstream\n02:25 2021: Peak optimism—$936B at year-end as EV scale narrative dominates\n03:55 2022: The whiplash begins—Tesla slips to $584B amid rate shocks and demand tradeoffs\n05:15 2023: Price-war gravity—Tesla down to $523B while BYD stabilizes near ~$101B\n06:40 2024: Recovery flickers—Tesla rebounds to $800B as competition intensifies\n07:55 2025: New equilibrium—Tesla closes at $739B while BYD holds steady ~$125B\n\nWhat this visualization shows:\n- Tesla’s market-cap volatility as pricing pressure flips from growth signal to margin risk.\n- BYD’s steadier climb—less “hero-price” dependence, more manufacturing scale.\n- Traditional automakers (GM, Ford) acting like a “control group” in an EV era.\n- NVIDIA included as a broader “risk-on / tech sentiment” benchmark, so you can see when Tesla’s story rides the wider market wave.\n\n👉 Drop a comment: Should Tesla’s next move be deeper price cuts for volume—or higher pricing to protect margins?\n\nIf you want more data-driven chart-races like this, subscribe and hit the bell.\n\nHashtags: #tesla #ev #pricewar #byd #marketcap #autoindustry #chartrace #investing #cars #business",
-  "instagram_caption": "🚀 Tesla’s Price War: the chart that shows what “lower prices” really did.\n\nBack in 2020, Tesla wasn’t just selling cars—it was selling a future. At year-end 2020, Tesla’s market cap was about $614B. Investors treated EV growth like a straight line upward… and by 2021 it peaked hard: roughly $936B at year-end. This is when “scale + hype” became the dominant narrative.\n\nThen reality hit. In 2022, the world got tougher—rates rose, competition tightened, and pricing became the battlefield. Tesla’s year-end market cap fell to about $584B. That decline wasn’t subtle: it signaled that “growth at any cost” started to look like “growth with margin risk.” Meanwhile, BYD—already deep in manufacturing scale—stayed comparatively steadier around ~$122B by year-end 2022, building pressure through volume instead of sudden narrative swings.\n\nBy 2023, the price-war era was fully underway. Tesla closed around $523B at year-end, while BYD hovered near ~$101B—showing a different kind of pressure: not the same cliff, but relentless competition forcing every player to sharpen costs and speed. GM and Ford, acting like a market “control group,” moved in smaller bands—GM around ~$50B and Ford down near ~$36B—because their EV story was still catching up.\n\n2024 brought a partial rebound for Tesla—back to about $800B at year-end. But the story doesn’t end in victory laps. By 2025, Tesla settled closer to $739B at year-end as the market priced in a new reality: price cuts may buy demand, but the market still demands profitability. BYD ended 2025 around $125B—proving the price war didn’t just hit Tesla. It reshaped the entire ecosystem.\n\n💬 Question: If you were Tesla’s CEO in 2026, would you prioritize deeper discounts for market share—or margin-first pricing to stabilize valuation?\n\nFollow for more chart-race timelines that turn headlines into numbers—and smash that like button if you want Part 2.",
-  "facebook_caption": "Tesla’s pricing strategy between 2020 and 2025 shows how a “price war” can rapidly shift investor expectations from growth certainty to margin risk.\n\nTesla’s market cap climbed from about $614B in 2020 to a peak near $936B in 2021. But as competitive pressure increased and macro conditions worsened, Tesla fell to roughly $584B at year-end 2022 and continued down to about $523B by year-end 2023—consistent with markets reacting to the financial implications of aggressive price cuts.\n\nBYD followed a different trajectory: it rose quickly through 2021–2022 (about $118B to ~$122B), then remained relatively steadier through 2023–2025 (about ~$101B to ~$125B by year-end 2025). GM and Ford moved in narrower ranges over the same period, reflecting their slower EV valuation repricing compared with Tesla.\n\nBy 2024–2025, Tesla partially recovered (about $800B in 2024 to ~$739B in 2025), but the valuation stayed meaningfully below the 2021 peak—highlighting that the market now treats pricing actions as an ongoing margin lever, not a one-time growth catalyst.\n\n#tesla #ev #pricewar #byd #marketcap #autoindustry #businessnews #investing #chartrace #electriccars",
-  "threads_caption": "Tesla’s price war feels like a meme until you plot the market cap. 📉➡️📈\n\nTesla jumped from ~$614B (2020) to ~$936B (2021), then slid to ~$584B (2022) and ~$523B (2023) as pricing pressure and competition took center stage. BYD, meanwhile, climbed and stayed steadier—ending 2023 around ~$101B and 2025 around ~$125B.\n\nIf you had to bet: should Tesla chase volume with lower prices, or protect margins with higher pricing? What would you do in 2026?",
-  "twitter_caption": "Tesla surged to ~$936B (2021), then slid to ~$523B (2023) as the price war hit margins. BYD stayed steadier (~$101B → ~$125B by 2025). Who wins the next pricing chapter?",
+  "youtube_description": "⏱️ Chapters\n00:00 — The “answer era” begins (2019–2021)\n02:05 — When chatbots stop being demos (late 2022)\n03:10 — 2023: Search results start to feel optional\n04:35 — 2024: Copilot-style flows widen the funnel\n06:10 — 2025–2026: The new homepage becomes an AI prompt\n\n🚨 What this video shows\nThis timeline compares four “where users go first” trajectories:\n• Google Search share drifting down as AI answers reduce click-through\n• Bing’s steady climb as Microsoft packages chat + search into one experience\n• ChatGPT’s rise from near-zero to double-digit “direct discovery” share\n• The rest of search splintering as users consolidate into fewer interfaces\n\n📌 Visualization tips for your chart-race\nUse a high-contrast scheme: Google in deep blue sliding steadily; ChatGPT in neon green surging late; Bing in electric cyan rising; “Others” in gray shrinking.\n\n📣 CTA\nIf you want more dramatic market timeline races like this, hit LIKE, SUBSCRIBE, and comment which year felt the most “obvious” to you—2022, 2023, 2024, or the 2025 shift.\n\n#keywords for context\nSearch market share, AI answer engines, conversational discovery, ChatGPT impact, Bing Copilot adoption",
+  "instagram_caption": "🚀 The 2020s AI Search Shift: when “click” became “ask”\n\nFor years, Google was the default front door. In 2019, Google Search sat at about **92%** of search share. Even as competition existed, the mental model was the same: type → get links → click. But the story broke as AI systems moved from “writing tools” into **answer engines**.\n\nBy **2022**, Google was still dominant at roughly **90%**, while the rest of the field stayed small and fragmented. Then the moment that changed user behavior arrived: the surge of chat-style AI that answered questions directly. In our timeline, that shows up as ChatGPT rising from about **0.3% (2021)** to **1.2% (2022)**—small numbers, but huge meaning: people were beginning to **stop searching for links** and start **searching for answers**.\n\nIn **2023**, the effect accelerates. Google dips to about **88.3%**, while ChatGPT jumps to about **3.6%**. Microsoft’s Bing benefits too—its share climbs from **3.7% (2022)** to **4.3% (2023)** as chat + search experiences pull users into a “one interface, one session” workflow.\n\nFast-forward to **2024–2026** and the chart race becomes brutal. Google falls from **86.4% (2024)** to about **83.0% (2026)**. ChatGPT keeps compounding—**6.8% → 9.4% → 12.0%**. Bing rises to roughly **7.0%** by 2026. Meanwhile “Others” shrinks toward zero as users concentrate around the best answer-first flows.\n\nThis is the real takeaway: the battleground isn’t just rankings anymore—it’s **time-to-answer**.\n\n💬 Which would you personally use first in 2026: Google results, Bing + Copilot chat, or prompting ChatGPT directly?",
+  "facebook_caption": "In the 2020s, “search” shifted from a link-discovery model to an answer-first experience—reshaping user attention. In 2019, Google held an estimated **92%** of search share. By 2022, it remained dominant at **90%**, but the introduction of chat-style AI began changing user behavior even before it scaled widely.\n\nBy 2023, the effect is visible in the chart: Google declines to about **88.3%**, while ChatGPT rises to roughly **3.6%** of direct discovery/share. Bing also gains traction, moving from **3.7% (2022)** to **4.3% (2023)** as conversational search packaging improves.\n\nFrom 2024 to 2026, the trend becomes more dramatic. Google falls from **86.4% (2024)** to about **83.0% (2026)**. ChatGPT climbs through **6.8% (2024)**, **9.4% (2025)**, reaching **12.0% (2026)**. Bing continues upward to approximately **7.0%** by 2026. “Other” engines decline as users consolidate into fewer, more integrated answer flows.\n\nBottom line: the interface changed what “search” means—less clicking, more prompting.",
+  "threads_caption": "Wild chart idea: search didn’t just get more competitors—it got redefined.\n\nIn 2019 Google was ~92% of search share. By 2022 it’s still ~90%, but chat-style answers start pulling people away. Then 2023–2026 gets spicy: ChatGPT goes ~3.6% → ~12% by 2026, Google slides ~88.3% → ~83.0%, and Bing climbs ~4.3% → ~7.0%.\n\nIf you had to guess your own habit today: are you “clicking results” or “asking for answers” first? 👇",
+  "twitter_caption": "Search got dethroned by answers. Google ~92% (2019) → ~83% (2026). ChatGPT ~0% → ~12%. Bing ~2.7% → ~7%. Which one do you open first?",
   "hashtags": [
-    "#tesla",
-    "#ev",
-    "#electricvehicles",
-    "#pricewar",
-    "#byd",
-    "#automotivenews",
-    "#stockmarket",
-    "#marketcap",
+    "#artificialintelligence",
+    "#ai",
+    "#chatgpt",
+    "#google",
+    "#bing",
+    "#copilot",
+    "#search",
+    "#searchengine",
+    "#techtrends",
     "#chartrace",
     "#dataviz",
-    "#investing",
-    "#business",
-    "#motors",
-    "#cars",
-    "#margin",
-    "#demand",
-    "#competition",
-    "#sustainability",
-    "#techtrends",
-    "#growth",
-    "#riskon",
-    "#macro",
-    "#manufacturing",
-    "#innovation",
-    "#wallstreet",
-    "#corporatefinance",
-    "#futureoftransport",
-    "#mobility",
-    "#capitalmarkets",
-    "#finance"
+    "#datajournalism",
+    "#marketshare",
+    "#digitaltransformation",
+    "#productdesign",
+    "#userbehavior",
+    "#conversationalai",
+    "#answerfirst",
+    "#generativeai",
+    "#futureofsearch",
+    "#startupnews",
+    "#bigtech",
+    "#internettrends",
+    "#growthstory",
+    "#viraldata",
+    "#reels",
+    "#youtubegrowth",
+    "#contentstrategy",
+    "#innovation"
   ]
 }
