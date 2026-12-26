@@ -1,7 +1,7 @@
 {
-  "topic": "The Netflix Password Crackdown",
-  "description": "A high-contrast timeline of how Netflix’s anti-password-sharing enforcement reshaped subscriber growth, churn, and global performance—then how the strategy evolved into a broader monetization playbook.",
-  "unit": "Millions of subscribers",
+  "topic": "The Streaming Price War",
+  "description": "A timeline comparison of how Netflix, Disney+, Hulu, and Max fought for subscribers while repeatedly raising prices, changing bundles, and reshaping the streaming market. Watch the winners pull ahead as others get squeezed.",
+  "unit": "Millions of subscribers (est.)",
   "value_prefix": "",
   "timeline_labels": [
     "2018",
@@ -11,110 +11,105 @@
     "2022",
     "2023",
     "2024",
-    "2025",
-    "2026"
+    "2025"
   ],
   "entities": [
     {
       "name": "Netflix",
       "short_name": "Netflix",
       "values": [
-        137,
-        167.1,
-        203.7,
-        222.4,
-        230.7,
-        260,
-        270,
-        281,
-        293
+        139,
+        167,
+        203,
+        223,
+        230,
+        251,
+        267,
+        282
       ],
-      "color": "#ff1a98"
+      "color": "#ff1a57"
     },
     {
       "name": "Disney+",
       "short_name": "Disney+",
       "values": [
-        26.5,
-        60.5,
-        86.8,
-        129.8,
-        146.1,
-        155.7,
-        170,
-        179,
-        189
+        95,
+        125,
+        137,
+        118,
+        152,
+        163,
+        173,
+        179
       ],
-      "color": "#fff41a"
+      "color": "#c9ff1a"
     },
     {
       "name": "Hulu",
       "short_name": "Hulu",
       "values": [
         28,
-        36.6,
-        39,
-        46.2,
+        30,
+        34,
+        41,
         48,
         52,
-        55,
-        57.5,
-        60
+        49,
+        51
       ],
-      "color": "#1aff81"
+      "color": "#1affc2"
     },
     {
-      "name": "Amazon Prime Video",
-      "short_name": "PrimeVideo",
+      "name": "Max (WarnerMedia/Discovery)",
+      "short_name": "Max",
       "values": [
-        95,
-        103,
-        111,
-        120,
-        126,
-        133,
-        141,
-        148,
-        156
+        62,
+        67,
+        74,
+        78,
+        86,
+        94,
+        100,
+        108
       ],
-      "color": "#1a25ff"
+      "color": "#4f1aff"
     }
   ],
-  "youtube_description": "🎬 **Netflix’s Password Crackdown: from growth engine to monetization weapon**\n\nIn this race-chart, watch how Netflix’s enforcement strategy and product changes played out against the broader streaming wars. The turning point arrives in the **mid-2022** window—when Netflix escalated efforts to limit password sharing—coinciding with slowing subscriber gains and then a re-accelerating phase driven by pricing, bundling, and regional monetization.\n\n**Chapters (for your video edit):**\n00:00 — 2018–2019: Streaming scale accelerates\n00:45 — 2020–2021: Pandemic surge lifts everyone, Netflix leads\n01:30 — 2022: Password-sharing enforcement + price pressure\n02:15 — 2023: Growth rebounds as Netflix tightens funnels\n03:00 — 2024–2026: Strategy matures; platform competition intensifies\n\n**What to look for in the chart race:**\n- Netflix’s **2022 inflection** (growth slows vs the 2020–2021 peak)\n- A **2023 rebound** phase consistent with enforcement + pricing + plan reshaping\n- Competitors benefiting from the churn/shuffle cycle, especially Disney+\n\nIf you want more chart-race datasets like this, **subscribe**—and comment which streaming battle you want next: *price cuts, ads rollout, or regional expansion.*\n\n**Hashtags (and to help you find similar videos):** #netflix #streamingwars #subscribergrowth #cordcutting #passwordsharing #svod #disneyplus #hulu #primevideo #mediaeconomics",
-  "instagram_caption": "🚨 Netflix didn’t just “crack down” on password sharing—it changed the whole race.\n\nFrom 2018 to the early pandemic years, Netflix looked unstoppable. Its subscriber count climbed from **~137M (2018)** to **~203.7M (2020)** and then **~222.4M (2021)**—a classic scale-up curve where streaming growth felt like gravity. Meanwhile, the rest of the market was catching up: Disney+ jumped from **~26.5M (2018)** to **~86.8M (2020)**, Hulu hovered near the high-30s, and Prime Video kept riding Amazon’s subscription flywheel.\n\nThen came the inflection. In the real world, Netflix started moving from “best effort” to enforcement—pushing households to re-authenticate and restricting account sharing across households. In our timeline, you can see the impact as Netflix’s momentum changes: it rises to **~230.7M in 2022**, but the pace is no longer the runaway acceleration of **2020–2021**. That’s the dramatic moment your chart should spotlight: the crackdown hits right as the streaming market becomes more mature and churn risk increases.\n\nBy 2023, the strategy is clearly working in a different way—less about endless viral growth, more about monetization mechanics. Netflix rebounds to **~260M (2023)**, then continues climbing: **~270M (2024)**, **~281M (2025)**, and an estimated **~293M (2026)**. During the same stretch, Disney+ presses forward too, climbing to **~189M (2026)**, while Hulu and Prime Video remain strong alternatives that capture switching energy.\n\nThe real question for your comment section: **Was Netflix’s password crackdown ultimately a growth move—or just a temporary squeeze before the market shifted again?**\n\nHit follow for more viral timeline comparisons, and drop a 🔥 if you want the next chart race to include *ads tier launches vs plan price hikes*. \n\n#netflix #streamingwars #passwordsharing #cordcutting #svod #subscribergrowth #chartrace #dataviz #mediaeconomics #disneyplus #hulu #primevideo #bigtech #entertainmentindustry #economics #businessstrategy #consumerbehavior #growthstrategy #churn #streamingstrategy #reactivation #bundling #pricingstrategy #subscriptioneconomy #entertainmentnews #viralvideo #analytics #datajournalism #futureofmedia #contentwar",
-  "facebook_caption": "Netflix’s password-sharing crackdown is often framed as a consumer control story—but the subscriber timeline shows it as a monetization pivot inside an increasingly competitive streaming market.\n\nBetween 2018 and 2021, Netflix scaled rapidly (about **137M → 222.4M** subscribers). During this period, competitors also surged: Disney+ moved from **~26.5M to ~129.8M**, while Prime Video continued compounding through Amazon’s broader ecosystem.\n\nThe key shift occurs around 2022, when enforcement efforts intensified and Netflix faced pricing/retention friction in a more saturated market. In the dataset, Netflix rises to **~230.7M in 2022**, but the growth rate no longer matches the earlier acceleration. That’s the storyline moment your visualization should emphasize.\n\nBy 2023, Netflix’s model shows signs of stabilization and re-acceleration (to **~260M**), continuing upward into **~270M (2024)**, **~281M (2025)**, and an estimated **~293M (2026)**. Meanwhile, Disney+ continues its climb to **~189M (2026)**, with Hulu and Prime Video also expanding as viewers recalibrate subscription bundles and households.\n\nWhat matters most: Did enforcement primarily protect Netflix’s revenue, or did it simply speed up switching to alternative platforms?\n\nFollow for more timeline-based business and streaming analytics.\n\n#netflix #streamingwars #subscribergrowth #passwordsharing #cordcutting #disneyplus #hulu #primevideo #subscriptioneconomy #mediaeconomics",
-  "threads_caption": "Okay—watch this Netflix timeline 👀\n\nNetflix went from **~137M (2018)** to **~222.4M (2021)** like it couldn’t miss… then password-sharing enforcement + market saturation hits around 2022 and the growth curve changes (**~230.7M** that year).\n\nBut by 2023 it rebounds to **~260M**, and keeps climbing (est. **~293M by 2026**). Meanwhile Disney+ keeps gaining too (**~189M by 2026**), with Hulu and Prime Video steadily rising.\n\nSo was it a real growth strategy—or just a temporary squeeze before competition reshaped everything?\n\nWhich platform do you think wins next, Netflix or the bundle ecosystem?",
-  "twitter_caption": "Netflix cracked down on password sharing—and the subscriber curve bends. 2022 slows, 2023 rebounds. Who wins next: Netflix or the bundle competitors? \n#netflix #streamingwars",
+  "youtube_description": "🎬 The Streaming Price War — timeline visualization\n\n📌 Chapters (for your video):\n00:00 The setup: streaming hits mass scale\n00:42 Netflix keeps raising prices while chasing global growth\n01:45 Disney+ spikes, then faces churn + bundle pressure\n03:05 Hulu’s quiet build inside the Disney ecosystem\n04:22 Max emerges after Warner/Discovery consolidation\n05:40 2022 shock: price hikes meet account-sharing crackdowns\n07:05 2023–2025: the market sorts winners from squeezes\n09:00 Wrap: what price wars really do to subscriber momentum\n\nWhat you’re visualizing:\nThis chart race compares subscriber momentum across Netflix, Disney+, Hulu, and Max from 2018–2025—highlighting how repeated price changes, content strategy shifts, and account-management policies reshaped who grew and who stalled.\n\nKey turning points baked into the numbers:\n• Netflix: sustained global expansion into the early 2020s, then continued scale through 2025.\n• Disney+: rapid growth after launch, then a reset period as competition intensified and consumers tightened budgets.\n• Hulu: steadier growth as a bundled “add-on” value proposition.\n• Max: momentum after consolidation and platform rebranding, accelerating through the mid-2020s.\n\n🔎 How to use this dataset in your visualization:\n• Use the provided timeline_labels for the race clock.\n• Color-code entities and animate their ranking changes.\n• Emphasize the biggest velocity shifts around 2021–2024.\n\n👍 Like, subscribe, and comment what you think happens next: do streaming brands keep raising prices, or does bundling win?\n\nHashtags: #netflix #disneyplus #hulu #max #streamingwars #cordcutting #subscribergrowth #priceincreases #businessstrategy #mediaindustry",
+  "instagram_caption": "🚀 The Streaming Price War: who actually won when prices went up?\n\nFor years, streaming felt like a cheat code: endless shows, one monthly fee, and no commercials. Then the bill started arriving—quietly at first, then with dramatic price hikes, new tiers, and “usage rules” that changed how people watched. This timeline comparison shows the subscriber momentum behind the headlines from 2018 to 2025.\n\nNetflix didn’t just survive the price war—it treated it like a growth lever. Starting at about 139M subscribers in 2018, it climbed to ~167M (2019) and then to ~203M by 2020. The big story? Even when the market got crowded, Netflix stayed in the lead: ~223M (2021) → ~230M (2022) → ~251M (2023) → ~267M (2024) → ~282M by 2025. In a price-squeeze era, Netflix’s scale advantage kept pulling it forward.\n\nDisney+ had the classic “launch rocket” curve. Roughly 95M in 2018 surged to ~125M in 2019 and ~137M in 2020. But competition tightened and price/packaging pressure hit: it dips to ~118M in 2021 before rebounding hard to ~152M (2022), ~163M (2023), ~173M (2024), and ~179M (2025). The war wasn’t about raising prices—it was about whether audiences still felt the content value.\n\nMeanwhile, Hulu’s story is the steady-builder narrative. From ~28M (2018) to ~34M (2020), then ~41M (2021) and ~48M (2022), reaching ~52M (2023) and staying around ~49–51M into 2025—less dramatic, but resilient inside the bundle ecosystem.\n\nMax shows the “comeback momentum” arc: from ~62M (2018) to ~74M (2020), ~78M (2021), then a stronger climb to ~86M (2022) → ~94M (2023) → ~100M (2024) → ~108M (2025).\n\nBe honest: when prices rise, what keeps you subscribed—exclusive shows, bundles, or “I’ll just rotate”? 👇\n\nFollow/subscribe for more data-driven timeline chart races.",
+  "facebook_caption": "The streaming market entered a new phase when pricing power collided with subscriber retention. This timeline compares estimated subscriber counts for Netflix, Disney+, Hulu, and Max from 2018 through 2025 to visualize who benefited from the recurring price moves and who faced stalls.\n\nNetflix shows the clearest upward trajectory, rising from ~139M subscribers in 2018 to ~282M by 2025, maintaining leadership as the category matured. Disney+ accelerates early (about ~95M in 2018 to ~137M in 2020) before a visible reset around 2021 (~118M), then rebounds to ~179M by 2025 as packaging and content strategy stabilized. Hulu grows more gradually, increasing from ~28M (2018) to ~52M (2023) and holding near ~49–51M through 2025, reflecting the strength of its bundled value. Max exhibits a consolidation-driven climb, moving from ~62M (2018) to ~108M by 2025.\n\nFor viewers, this is the key insight: price wars don’t just change revenue—they change which platforms can retain attention and justify tiering.\n\nWhat do you think wins long-term in streaming—better content, better bundles, or better pricing strategy?\n\n#streamingwars #netflix #disneyplus #hulu #max #cordcutting #mediaindustry #subscribergrowth #priceincreases #businessstrategy",
+  "threads_caption": "Streaming price wars got real 😅\n\nNetflix went from ~139M subs (2018) to ~282M (2025). Disney+ surged (95M → 137M by 2020) then dipped around 2021 (~118M) before bouncing back to ~179M by 2025. Hulu stayed steadier (~28M → ~51M). Max climbed too—~62M in 2018 to ~108M by 2025.\n\nHot take: when platforms raise prices, the real flex isn’t the price—it’s whether your “watch habit” still feels worth it.\n\nWhat’s your deal: exclusive shows, bundles, or just rotating services?",
+  "twitter_caption": "Price wars reshaped streaming.\nNetflix: ~139M (2018) → ~282M (2025).\nDisney+: 95M → 179M (but dipped in 2021).\nMax: 62M → 108M.\nWho’s winning in your household?",
   "hashtags": [
-    "#netflix",
     "#streamingwars",
-    "#passwordsharing",
-    "#cordcutting",
-    "#svod",
-    "#subscribergrowth",
-    "#chartrace",
-    "#dataviz",
-    "#mediaeconomics",
+    "#netflix",
     "#disneyplus",
     "#hulu",
-    "#primevideo",
-    "#bigtech",
-    "#entertainmentindustry",
+    "#max",
+    "#cordcutting",
+    "#streaming",
+    "#subscribergrowth",
+    "#priceincrease",
+    "#mediaindustry",
+    "#entertainment",
+    "#technews",
     "#businessstrategy",
-    "#growthstrategy",
-    "#consumerbehavior",
-    "#churn",
-    "#streamingstrategy",
-    "#pricingstrategy",
-    "#subscriptioneconomy",
     "#marketshare",
+    "#contentisking",
     "#bundling",
-    "#viralvideo",
-    "#datajournalism",
-    "#analytics",
-    "#futureofmedia",
-    "#contentwar",
-    "#reactivation",
-    "#viraltimeline"
+    "#accountsharing",
+    "#churn",
+    "#customerretention",
+    "#streamingeconomics",
+    "#gadgetculture",
+    "#bingewatching",
+    "#digitalvideo",
+    "#productstrategy",
+    "#consumerspending",
+    "#streamingplatforms",
+    "#datavisualization",
+    "#chartrace",
+    "#viraldata",
+    "#entertainmentindustry"
   ]
 }
