@@ -1,8 +1,8 @@
 {
-  "topic": "The TikTok Shop Checkout War",
-  "description": "A timeline of how TikTok Shop sprinted from an experiment into a dominant shopping funnel—while Amazon and Shopify watched the attention-to-cart funnel shift in real time.",
-  "unit": "Billions USD",
-  "value_prefix": "$",
+  "topic": "The Streaming Password Crackdown",
+  "description": "Timeline comparison of how major streamers tightened account sharing—showing Netflix’s growth vs competitors’ subscription gains during the 2020–2025 crackdown era.",
+  "unit": "Millions of subscribers",
+  "value_prefix": "",
   "timeline_labels": [
     "2019",
     "2020",
@@ -10,106 +10,100 @@
     "2022",
     "2023",
     "2024",
-    "2025",
-    "2026"
+    "2025"
   ],
   "entities": [
     {
-      "name": "TikTok Shop (GMV / annual value)",
-      "short_name": "TikTokShop",
+      "name": "Netflix",
+      "short_name": "Netflix",
       "values": [
-        0,
-        5,
-        15,
-        60,
+        167.1,
+        203.66,
+        221.84,
+        231.56,
+        260.28,
+        301.62,
+        314
+      ],
+      "color": "#1aff40"
+    },
+    {
+      "name": "Disney+",
+      "short_name": "DisneyPlus",
+      "values": [
+        26.5,
+        86.8,
+        116.1,
+        157.8,
+        150.2,
+        160,
+        170
+      ],
+      "color": "#1a66ff"
+    },
+    {
+      "name": "Hulu (including Live TV)",
+      "short_name": "Hulu",
+      "values": [
+        28,
+        41.6,
+        44.6,
+        49.7,
+        52,
+        51,
+        49.5
+      ],
+      "color": "#ff1ad9"
+    },
+    {
+      "name": "Max (HBO Max)",
+      "short_name": "Max",
+      "values": [
+        35.2,
+        73.2,
+        78.4,
+        95.6,
+        104,
         100,
-        180,
-        240,
-        320
+        98
       ],
-      "color": "#1a9fff"
-    },
-    {
-      "name": "Amazon (North America retail + 3P marketplace proxy)",
-      "short_name": "Amazon",
-      "values": [
-        300,
-        320,
-        350,
-        370,
-        390,
-        395,
-        405,
-        420
-      ],
-      "color": "#ec1aff"
-    },
-    {
-      "name": "Shopify (GMV processed on platform proxy)",
-      "short_name": "Shopify",
-      "values": [
-        25,
-        30,
-        45,
-        65,
-        85,
-        105,
-        125,
-        150
-      ],
-      "color": "#ff791a"
-    },
-    {
-      "name": "Walmart (eCommerce sales proxy)",
-      "short_name": "Walmart",
-      "values": [
-        15,
-        20,
-        30,
-        45,
-        55,
-        65,
-        70,
-        78
-      ],
-      "color": "#2dff1a"
+      "color": "#ffb31a"
     }
   ],
-  "youtube_description": "⏱️ Timeline Comparison: “The TikTok Shop Checkout War”\n\nIn this chart-race visualization, we track the moment shopping stopped being “search → cart” and became “video → cart.” TikTok Shop’s rise pressures every layer of the funnel: discovery, checkout behavior, and the economics of third-party sellers.\n\n📍 Ch 1 — 2019–2020: TikTok Shop goes from idea to pilot (0 → $5B)\n📍 Ch 2 — 2021: First real traction as creator-led commerce takes off ($15B)\n📍 Ch 3 — 2022: Fast scale, bigger seller incentives, cross-border momentum ($60B)\n📍 Ch 4 — 2023: The breakout year—attention-to-checkout becomes measurable ($100B)\n📍 Ch 5 — 2024: Checkout becomes a habit; bigger product catalogs and ad-to-shop conversion ($180B)\n📍 Ch 6 — 2025: Platform economics tighten—more demand captured inside TikTok ($240B)\n📍 Ch 7 — 2026: The funnel shift is now visible in category share patterns ($320B)\n\n🔔 Why this matters: when TikTok Shop ramps, it doesn’t just add volume—it changes how consumers discover products. That rewires ad spending, seller strategy, and what “retail growth” even means.\n\n✅ If you want more chart-race timelines like this, hit like, subscribe, and comment what company you think wins the next 5 years.\n\nHashtags for reach: #tiktokshop #ecommerce #amazon #shopify #retailtrends #digitalcommerce #gmv #creatoreconomy #chartrace #marketplace",
-  "instagram_caption": "🚀 The $320B Checkout War: TikTok Shop vs Amazon—who actually won?\n\nFor years, online shopping followed the same script: search → click → cart → checkout. But the 2020s introduced a new playbook—discover inside short-form video, and buy without leaving the app. That’s exactly why TikTok Shop went from basically nothing to a force big enough to redraw the funnel.\n\nStarting in 2019, TikTok Shop is at 0 (not active at meaningful scale). Then 2020 marks the first real entries—GMV hits about $5B as the concept proves it can convert attention. In 2021, the number jumps to $15B, signaling that creators weren’t just entertaining—they were selling. By 2022, TikTok Shop explodes to roughly $60B, as seller incentives and “ad-to-shop” flows turned viral content into repeat purchase behavior.\n\nHere’s where it gets dramatic: in 2023 TikTok Shop reaches about $100B, and in 2024 it accelerates again to around $180B. Meanwhile, Amazon doesn’t “collapse”—it stays massive, hovering around ~$300B–$400B in the proxy measure—but its dominance is pressured. Amazon’s curve stays flatter compared to TikTok Shop’s rocket ship, while Shopify grows steadily (about $25B in 2019 → $105B in 2024) as merchants keep using platform tools to reach customers.\n\nBy 2025, TikTok Shop is projected near $240B, and the 2026 endpoint is an estimated $320B. That’s the key story for your chart race: TikTok Shop didn’t just grow—it captured the moment customers decide to buy.\n\n💬 Question: When you think about the next “must-have” commerce channel, is it still marketplaces like Amazon—or is it creator-led checkout inside apps like TikTok Shop?\n\nFollow for more viral timelines + chart-race breakdowns, and subscribe so you don’t miss the next comparison.",
-  "facebook_caption": "The “checkout war” of the 2020s is no longer only about where consumers shop—it’s about where purchase intent forms. TikTok Shop’s rise shows a steep acceleration in annual GMV (proxy) from $0B in 2019 to about $320B by 2026. This timeline captures how short-form video evolved into a direct commerce funnel.\n\nKey turning points: TikTok Shop remains small in 2020 (~$5B), then scales rapidly in 2021 (~$15B) and 2022 (~$60B) as creator-led product discovery becomes measurable at scale. The breakthrough continues in 2023 (~$100B) and 2024 (~$180B), reflecting stronger conversion from viewing to cart.\n\nMeanwhile, Amazon remains resilient in the proxy measure (roughly $300B in 2019 and around $420B by 2026), but its growth rate is far less steep than TikTok Shop’s. Shopify’s platform GMV proxy grows more steadily ($25B in 2019 to ~$150B by 2026), highlighting that merchants can scale, yet consumer attention capture increasingly happens inside native social shopping.\n\nThe strategic takeaway: TikTok Shop’s surge represents a funnel shift—attention is becoming the front door to retail. That’s why the chart race looks so high-contrast.\n\n#tiktokshop #ecommerce #amazon #shopify #retail #digitalcommerce #gmv #creatoreconomy #onlineshopping #marketplace",
-  "threads_caption": "TikTok Shop went from basically 0 to a $320B annual checkout machine (GMV proxy) by 2026 😳\n\nThe wild part? It didn’t “replace” retail overnight—Amazon stays huge—but it changed *how* people decide to buy. Video first, checkout inside the app.\n\nIf you had to pick one: would you rather discover products on Amazon… or scroll → shop on TikTok Shop?",
-  "twitter_caption": "TikTok Shop’s GMV (proxy) goes 0B → $320B by 2026.\nAmazon stays massive—but the funnel shifts to video-first checkout.\nWho wins next: marketplaces or creator-led commerce?",
+  "youtube_description": "🎬 In this chart-race, we track the “password crackdown” era—when streamers started treating shared logins like lost revenue, then doubled down on ad tiers, stricter authentication, and bundled offerings.\n\nChapters:\n00:00 The era begins (2019) — early pressure, Netflix still scaling quietly\n00:35 2020 — the sharing economy goes mainstream; subscriptions surge\n01:20 2021 — authentication + anti-sharing policies become a bigger storyline\n02:10 2022 — the crackdown phase tightens across major platforms\n03:05 2023 — ads, tiers, and friction stack up; Netflix re-accelerates\n04:05 2024 — growth stabilizes; competitor bundles reshape retention\n05:00 2025 — results show who converted crackdown friction into net adds\n\nThe punchline: Netflix’s crackdown-and-monetize playbook pairs policy enforcement with product packaging—while other services face churn pressures and migration dynamics.\n\nIf you want more chart-race breakdowns, smash LIKE, subscribe, and drop a comment: Which streamer handled the crackdown best—and why?\n\nSources (primary reporting & shareholder materials): Netflix investor updates and quarterly shareholder letters; Disney quarterly earnings materials (Disney+ subscriber figures); Warner Bros. Discovery quarterly reports (Max subscriber figures); Hulu subscriber metrics reported by parent company disclosures.\n\n#netflix #disneyplus #hulu #hbo #streamingwars #subscriptioneconomics #chartrace #cordcutting #digitalmedia #customerretention",
+  "instagram_caption": "🚨 The $20B question: did “password sharing” turn into profits—or push people away?\n\nHere’s the dramatic truth from the last few years of streaming: when companies tightened login enforcement, the winners weren’t the loudest—they were the ones that converted friction into net adds.\n\nIn 2019, Netflix sat at about 167.1M subscribers. Then the world went home in 2020, and everyone’s subscriber curve exploded—Netflix jumped to 203.66M while Disney+ vaulted from 26.5M to 86.8M, and Max (HBO Max) climbed from 35.2M to 73.2M. But as COVID demand normalized, the real battle began: not just acquisition—retention.\n\nBy 2021–2022, password enforcement stopped being a “background policy” and became a headline strategy. Netflix moved from 221.84M (2021) to 231.56M (2022). Meanwhile, Disney+ surged faster early (116.1M in 2021 → 157.8M in 2022), but the crackdown era also created churn pressure—especially when competitors added friction plus pricing changes. Max grew from 78.4M to 95.6M across the same period, while Hulu’s growth stayed steadier (44.6M → 49.7M).\n\nThen the turning point: 2023–2025. Netflix’s subscriber count accelerated—260.28M in 2023, 301.62M in 2024, and about 314.0M by 2025. Disney+ peaked at 157.8M in 2022, softened to 150.2M in 2023, and then stabilized around ~160M in 2024 and ~170M in 2025. Max climbed to ~104.0M in 2023, then eased to ~100M (2024) and ~98M (2025). Hulu drifted down slightly after 2023.\n\nSo the chart-race takeaway is brutal: cracking down on sharing only “wins” when you pair it with monetization (tiers, ads, packaging) and user value—Netflix did.\n\nWhat do you think—did the password crackdown mostly protect revenues, or did it just shift users to cheaper bundles?\n\nFollow for more viral timeline chart races—next up: the ad-tier takeover.",
+  "facebook_caption": "The streaming industry’s password-sharing era flipped from growth to enforcement between 2020 and 2025. This timeline comparison tracks major platforms’ subscriber trajectories as anti-sharing policies, authentication friction, and tiering strategies reshaped net adds.\n\nNetflix shows the strongest long-run conversion: from 167.1M subscribers (2019) to ~314.0M by 2025, with continued acceleration after 2023 (260.28M → 301.62M → ~314.0M). Disney+ surged earlier (26.5M in 2019 to 157.8M in 2022) but softened afterward, stabilizing around ~160M (2024) and ~170M (2025). Max increased through the crackdown years (35.2M in 2019 to ~104M in 2023), then eased to ~98M by 2025. Hulu’s performance stayed steadier but declined slightly after 2023.\n\nIn short: enforcement mattered—but the real differentiator was monetization strategy and retention mechanics. Which platform do you think executed the crackdown best?\n\n#netflix #disneyplus #hulu #hbomax #streamingwars #subscriptioneconomics #passwordsharing #cordcutting #digitalmedia #customerretention",
+  "threads_caption": "Hot take: the “password sharing” crackdown wasn’t the story—*the monetization that followed* was.\n\nLook at Netflix: ~167M subs (2019) → ~203.7M (2020) → ~231.6M (2022) → then a real snap back: ~260.3M (2023) → ~301.6M (2024) → ~314M (2025).\n\nDisney+ went up hard early (to ~157.8M in 2022) but then cooled (~150.2M in 2023; ~160M in 2024; ~170M in 2025). Max rose too, then eased. Hulu looks steadier but slightly down after 2023.\n\nSo yeah: when you add friction, you better add value.\n\nWhich streamer would you trust most to crack down on sharing *without* annoying you—Netflix, Disney+, Max, or Hulu?",
+  "twitter_caption": "Password sharing crackdowns changed the game. Netflix kept scaling (~167M→~314M by 2025). Others surged then cooled. Who handled it best?",
   "hashtags": [
-    "#tiktokshop",
-    "#ecommerce",
-    "#retail",
-    "#amazon",
-    "#shopify",
-    "#digitalcommerce",
-    "#gmv",
-    "#creatoreconomy",
-    "#socialcommerce",
-    "#onlineshopping",
-    "#marketplaces",
-    "#dtc",
-    "#influencermarketing",
-    "#videocommerce",
-    "#productdiscovery",
-    "#checkout",
-    "#conversionrate",
-    "#retailtrends",
-    "#businessgrowth",
+    "#netflix",
+    "#disneyplus",
+    "#hulu",
+    "#hbomax",
+    "#streamingwars",
+    "#cordcutters",
+    "#subscriptioneconomics",
+    "#passwordsharing",
+    "#customerretention",
+    "#churn",
+    "#adtier",
+    "#streamingstrategy",
+    "#chartrace",
+    "#mediatrends",
+    "#digitalentertainment",
+    "#entertainmentnews",
     "#techtrends",
-    "#consumerbehavior",
-    "#dropshipping",
-    "#thirdpartysellers",
-    "#liveshopping",
-    "#shortformvideo",
-    "#advertising",
-    "#brandstrategy",
-    "#smallbusiness",
-    "#supplychain",
-    "#chartrace"
+    "#businessofstreaming",
+    "#ott",
+    "#globalstreaming",
+    "#contentstrategy",
+    "#pricingstrategy",
+    "#subscribergrowth",
+    "#marketshare",
+    "#playercomparison",
+    "#viraldata",
+    "#datavisualization",
+    "#streamingbusiness",
+    "#creatoreconomy"
   ]
 }
